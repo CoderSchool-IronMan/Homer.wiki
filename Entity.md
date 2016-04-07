@@ -7,6 +7,7 @@
 * description
 * **comments** [{}]
 * **reactions** [{}]
+* status
 
 ## location:
 * latitude
@@ -18,11 +19,14 @@
 * ward
 * district
 * city
+* size
 
 ## user:
 * name
 * email
 * phone
+* rating
+* status: active, disabled
 
 ## comments:
 * content
@@ -37,3 +41,6 @@
 ## image:
 * id_image
 * url
+
+## search_query
+* query
