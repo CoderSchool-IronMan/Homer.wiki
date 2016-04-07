@@ -27,3 +27,8 @@
 * content
 * **user**{}
 * post_date
+
+## reaction: (like / dislike / report)
+* **user**{}
+* created_at
+* action_type
