@@ -1,6 +1,11 @@
-## home
-* **location**
-
+## home:
+* **location** {}
+* **address** {}
+* **user** {}
+* images []
+* price
+* description
+* **comments** [{}]
 
 ## location:
 * latitude
@@ -12,3 +17,13 @@
 * ward
 * district
 * city
+
+## user:
+* name
+* email
+* phone
+
+## comments:
+* content
+* **user**{}
+* post_date
