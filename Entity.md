@@ -2,10 +2,11 @@
 * **location** {}
 * **address** {}
 * **user** {}
-* images []
+* **images** [{image}]
 * price
 * description
 * **comments** [{}]
+* **reactions** [{}]
 
 ## location:
 * latitude
@@ -32,3 +33,7 @@
 * **user**{}
 * created_at
 * action_type
+
+## image:
+* id_image
+* url
