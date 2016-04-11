@@ -8,6 +8,7 @@
 * **comments** [{}]
 * **reactions** [{}]
 * status
+* size
 
 ## location:
 * latitude
@@ -19,7 +20,6 @@
 * ward
 * district
 * city
-* size
 
 ## user:
 * name
