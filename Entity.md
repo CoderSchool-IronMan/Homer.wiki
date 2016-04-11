@@ -1,4 +1,4 @@
-## home:
+## estate:
 * **location** {}
 * **address** {}
 * **user** {}
